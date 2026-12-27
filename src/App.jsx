@@ -1,18 +1,28 @@
-import './App.css'
+import './App.css';
+import CompA from './ComponentA.jsx';
+import CompB from './ComponentB.jsx';
+import CompC from './ComponentC.jsx';
+import './ComponentA.css';
+import './ComponentB.css';
+import './ComponentC.css';
 
 function App() {
-  const handleClick = () => {
-    alert('Hi....!')
-  }
-
   return (
     <>
-      <h1 className="hello-heading">Hello, World!</h1>
-      <button type="button" className="hello-button" onClick={handleClick}>
-        Click me to say Hello!
-      </button>
+      <h1>Hello from APP</h1>
+      <div className='MasterCard'>
+        <div className='CompCard'>
+          <CompA />
+        </div>
+        <div className='CompCard'>
+          <CompB />
+        </div>
+        <div className='CompCard'>
+          <CompC />
+        </div>
+      </div>
     </>
-  )
+  );
 }
 
-export default App
+export default App;
